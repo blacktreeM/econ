@@ -1,0 +1,151 @@
+"year","enrollment","tuition","salary","inst_name","city","county","unemp","poverty","income","pop1824"
+2010,13176,6643,62878,"University of Arkansas at Little Rock","Little Rock","Pulaski County",7,17.1,44733,35552
+2010,21405,6768,77922,"University of Arkansas","Fayetteville","Washington County",6.2,19.6,39692,30562
+2010,3428,5033,47401,"University of Arkansas at Pine Bluff","Pine Bluff","Jefferson County",10,22.7,35092,8590
+2010,13415,6640,56153,"Arkansas State University","Jonesboro","Craighead County",7.1,21.1,37780,12428
+2010,9815,4804,52976,"Arkansas Tech University","Russellville","Pope County",7.5,17.7,39040,9211
+2010,3638,4990,47700,"University of Arkansas at Monticello","Monticello","Drew County",10.3,20.9,34952,2547
+2010,11444,6908,54241,"University of Central Arkansas","Conway","Faulkner County",6.9,14.8,46199,18037
+2010,3708,5275,52890,"Henderson State University","Arkadelphia","Clark County",8.1,22.2,33433,4943
+2010,3379,6426,51455,"Southern Arkansas University","Magnolia","Columbia County",9.6,25.6,34538,3777
+2010,7751,4918,55444,"University of Arkansas-Fort Smith","Fort Smith","Sebastian County",7.7,20.5,38724,12095
+2011,13068,7041,64951,"University of Arkansas at Little Rock","Little Rock","Pulaski County",7.1,16.6,43898,36085
+2011,23199,7174,79120,"University of Arkansas","Fayetteville","Washington County",6,20.1,39230,31359
+2011,3188,5330,47797,"University of Arkansas at Pine Bluff","Pine Bluff","Jefferson County",10.6,24.3,37704,8313
+2011,13900,6934,58495,"Arkansas State University","Jonesboro","Craighead County",7,20.6,39410,12440
+2011,10464,5070,52700,"Arkansas Tech University","Russellville","Pope County",7.4,22.1,38095,9358
+2011,3920,5290,48177,"University of Arkansas at Monticello","Monticello","Drew County",10.9,22.6,35627,2665
+2011,11163,7183,56837,"University of Central Arkansas","Conway","Faulkner County",6.8,14.7,49314,18509
+2011,3774,5491,54928,"Henderson State University","Arkadelphia","Clark County",9.8,23.1,34478,5079
+2011,3382,6786,52326,"Southern Arkansas University","Magnolia","Columbia County",9.5,26.4,33533,3847
+2011,7606,4250,57864,"University of Arkansas-Fort Smith","Fort Smith","Sebastian County",8.2,21.2,38404,12205
+2012,12872,6854,70258.59375,"University of Arkansas at Little Rock","Little Rock","Pulaski County",6.6,18.6,44819,35926
+2012,24537,7554,85937.679688,"University of Arkansas","Fayetteville","Washington County",5.4,19.3,41856,31867
+2012,2828,5517,54070.136719,"University of Arkansas at Pine Bluff","Pine Bluff","Jefferson County",9.6,23.9,36346,8044
+2012,13877,7180,61826.878906,"Arkansas State University","Jonesboro","Craighead County",6.6,17.6,42437,12375
+2012,10950,5286,54422.042969,"Arkansas Tech University","Russellville","Pope County",7,17.9,40206,9069
+2012,3945,5560,38971.273438,"University of Arkansas at Monticello","Monticello","Drew County",10.1,24.7,33682,2746
+2012,11107,7333,58374.964844,"University of Central Arkansas","Conway","Faulkner County",6.3,14.4,49843,18882
+2012,3773,5708,57569.023438,"Henderson State University","Arkadelphia","Clark County",9.5,26.6,34482,4967
+2012,3330,7146,55508.578125,"Southern Arkansas University","Magnolia","Columbia County",8.6,24.5,35024,3809
+2012,7352,4386,63103.261719,"University of Arkansas-Fort Smith","Fort Smith","Sebastian County",7.5,20,38730,12469
+2013,12377,7094,71365.71875,"University of Arkansas at Little Rock","Little Rock","Pulaski County",6.4,17.3,46526,36189
+2013,25341,7818,86681.742188,"University of Arkansas","Fayetteville","Washington County",5.2,20.9,43302,32299
+2013,2615,5754,54381.578125,"University of Arkansas at Pine Bluff","Pine Bluff","Jefferson County",10.1,25.8,36169,7698
+2013,13552,7510,64404.515625,"Arkansas State University","Jonesboro","Craighead County",6.4,20,41608,12212
+2013,11369,5598,56310.726563,"Arkansas Tech University","Russellville","Pope County",7.1,20,39704,9035
+2013,3893,5793,51475.128906,"University of Arkansas at Monticello","Monticello","Drew County",9.4,24.8,35249,2723
+2013,11534,7595,60186.535156,"University of Central Arkansas","Conway","Faulkner County",6.3,14.9,49936,18911
+2013,3583,6137,56837.472656,"Henderson State University","Arkadelphia","Clark County",8.6,22.7,36517,4928
+2013,3404,7386,57923.007813,"Southern Arkansas University","Magnolia","Columbia County",8.6,23.2,36927,3969
+2013,7170,4528,63449.257813,"University of Arkansas-Fort Smith","Fort Smith","Sebastian County",7.3,22.1,41685,12317
+2014,11645,7432,74877.546875,"University of Arkansas at Little Rock","Little Rock","Pulaski County",5.4,16.1,45698,36169
+2014,26237,8210,88542.640625,"University of Arkansas","Fayetteville","Washington County",4.3,19.3,45589,33013
+2014,2513,5956,55863.292969,"University of Arkansas at Pine Bluff","Pine Bluff","Jefferson County",8.5,26.8,35927,7458
+2014,13144,7720,64086.042969,"Arkansas State University","Jonesboro","Craighead County",5.3,22.3,42851,11899
+2014,12002,5862,56050.921875,"Arkansas Tech University","Russellville","Pope County",6.1,18.3,39909,9048
+2014,3854,6082,52992.992188,"University of Arkansas at Monticello","Monticello","Drew County",8.1,24,36801,2814
+2014,11698,7889,61309.695313,"University of Central Arkansas","Conway","Faulkner County",5.4,14.7,51436,19019
+2014,3627,7561,57033.703125,"Henderson State University","Arkadelphia","Clark County",6.7,21.5,38504,5025
+2014,3546,7656,59434.144531,"Southern Arkansas University","Magnolia","Columbia County",7,24.1,37495,4038
+2014,6830,4727,63891.777344,"University of Arkansas-Fort Smith","Fort Smith","Sebastian County",5.5,22.1,39907,12048
+2015,11891,8108,72402.554688,"University of Arkansas at Little Rock","Little Rock","Pulaski County",4.5,19.4,46473,35594
+2015,26754,8522,89124.367188,"University of Arkansas","Fayetteville","Washington County",3.5,16.9,46418,33361
+2015,2658,6271,58736.945313,"University of Arkansas at Pine Bluff","Pine Bluff","Jefferson County",7,26.5,36990,7472
+2015,13410,8050,63989.789063,"Arkansas State University","Jonesboro","Craighead County",4.4,17.3,42460,11613
+2015,12054,6192,58933.417969,"Arkansas Tech University","Russellville","Pope County",5.2,20.8,41074,8793
+2015,3643,6446,53341.175781,"University of Arkansas at Monticello","Monticello","Drew County",6.7,21.2,39339,2763
+2015,11754,7889,62540.597656,"University of Central Arkansas","Conway","Faulkner County",4.6,14.8,51157,18887
+2015,3527,7802,58268.617188,"Henderson State University","Arkadelphia","Clark County",5.4,22.5,37856,4987
+2015,4095,7896,59784.335938,"Southern Arkansas University","Magnolia","Columbia County",6.4,23.8,38057,4130
+2015,6720,5086,62321.414063,"University of Arkansas-Fort Smith","Fort Smith","Sebastian County",4.7,22.1,41452,11860
+2016,11746,8633,69714,"University of Arkansas at Little Rock","Little Rock","Pulaski County",3.5,17.2,47966,35099
+2016,27194,8820,83630,"University of Arkansas","Fayetteville","Washington County",2.9,15.8,46367,33767
+2016,2821,6676,52530,"University of Arkansas at Pine Bluff","Pine Bluff","Jefferson County",5.8,23.3,38485,7297
+2016,14085,8200,62971,"Arkansas State University","Jonesboro","Craighead County",3.4,16.2,44091,11443
+2016,11894,6624,58617,"Arkansas Tech University","Russellville","Pope County",4.7,17.5,42916,8445
+2016,3924,7210,49651,"University of Arkansas at Monticello","Monticello","Drew County",5.4,19.2,40441,2741
+2016,11487,8224,61726,"University of Central Arkansas","Conway","Faulkner County",3.9,16,50909,18721
+2016,3551,8086,52252,"Henderson State University","Arkadelphia","Clark County",3.9,22.3,37247,5033
+2016,4771,8196,60880,"Southern Arkansas University","Magnolia","Columbia County",5.6,24.2,35322,4211
+2016,6584,5390,59947,"University of Arkansas-Fort Smith","Fort Smith","Sebastian County",3.6,16.9,42559,11612
+2017,11624,8459,68211,"University of Arkansas at Little Rock","Little Rock","Pulaski County",3.4,15,52361,34410
+2017,27558,9062,87058,"University of Arkansas","Fayetteville","Washington County",2.7,13.8,50400,34361
+2017,2612,7212,52615,"University of Arkansas at Pine Bluff","Pine Bluff","Jefferson County",5.4,23.5,38677,7123
+2017,13930,8478,63867,"Arkansas State University","Jonesboro","Craighead County",3.2,14.9,49355,11340
+2017,11830,7104,59458,"Arkansas Tech University","Russellville","Pope County",4.6,16.7,45803,8231
+2017,3700,7462,50736,"University of Arkansas at Monticello","Monticello","Drew County",4.9,20.3,41339,2548
+2017,11350,8524,62574,"University of Central Arkansas","Conway","Faulkner County",3.4,13.4,51535,18750
+2017,3334,8561,53694,"Henderson State University","Arkadelphia","Clark County",3.5,21.4,40536,4792
+2017,4643,8346,61502,"Southern Arkansas University","Magnolia","Columbia County",5,25.5,38488,4161
+2017,6638,5577,61825,"University of Arkansas-Fort Smith","Fort Smith","Sebastian County",3.5,18.6,44058,11364
+2018,10515,9392,69091,"University of Arkansas at Little Rock","Little Rock","Pulaski County",3.4,16.7,49957,33855
+2018,27778,9130,88851,"University of Arkansas","Fayetteville","Washington County",2.7,15.2,50893,34581
+2018,2579,7842,52910,"University of Arkansas at Pine Bluff","Pine Bluff","Jefferson County",5.4,22.2,38596,6986
+2018,13709,8607,62244,"Arkansas State University","Jonesboro","Craighead County",3.2,17.9,45615,11539
+2018,12101,7254,61247,"Arkansas Tech University","Russellville","Pope County",4.5,16,45788,7894
+2018,3111,7462,50887,"University of Arkansas at Monticello","Monticello","Drew County",4.6,19.5,42494,2513
+2018,11177,8751,63185,"University of Central Arkansas","Conway","Faulkner County",3.3,15.4,53882,18999
+2018,3961,8436,60318,"Henderson State University","Arkadelphia","Clark County",3.4,19.9,45408,4993
+2018,4468,8676,61652,"Southern Arkansas University","Magnolia","Columbia County",4.6,22.4,40909,4157
+2018,6557,5593,62233,"University of Arkansas-Fort Smith","Fort Smith","Sebastian County",3.4,15.6,46843,11277
+2019,9581,9512,62956,"University of Arkansas at Little Rock","Little Rock","Pulaski County",3.3,14.6,52684,33688
+2019,27559,9384,90348,"University of Arkansas","Fayetteville","Washington County",2.5,15.1,52158,34482
+2019,2498,8064,52205,"University of Arkansas at Pine Bluff","Pine Bluff","Jefferson County",5.6,24.4,40555,6825
+2019,13356,8900,65152,"Arkansas State University","Jonesboro","Craighead County",2.9,16.9,47766,11850
+2019,11829,7668,61610,"Arkansas Tech University","Russellville","Pope County",4.4,16.9,47519,7971
+2019,2855,7909,51397,"University of Arkansas at Monticello","Monticello","Drew County",4.9,18.5,44162,2371
+2019,10869,9188,63919,"University of Central Arkansas","Conway","Faulkner County",3,14.4,58482,18479
+2019,4037,8811,61573,"Henderson State University","Arkadelphia","Clark County",3.4,20.6,44105,4939
+2019,4475,8980,61508,"Southern Arkansas University","Magnolia","Columbia County",4.3,21.2,42964,4169
+2019,6265,5754,62867,"University of Arkansas-Fort Smith","Fort Smith","Sebastian County",3.1,15.9,48945,11231
+2020,8899,9512,89736,"University of Arkansas at Little Rock","Little Rock","Pulaski County",7.4,15.3,56171,35070
+2020,27562,9384,89642,"University of Arkansas","Fayetteville","Washington County",4.9,13.2,57712,37902
+2020,2668,8064,52889,"University of Arkansas at Pine Bluff","Pine Bluff","Jefferson County",8.4,18.9,40588,6554
+2020,13106,7315,65355,"Arkansas State University","Jonesboro","Craighead County",5.7,16.8,51797,14117
+2020,10829,7668,61253,"Arkansas Tech University","Russellville","Pope County",6.3,14.1,46350,8292
+2020,2645,7909,51343,"University of Arkansas at Monticello","Monticello","Drew County",6.8,18.4,46787,1981
+2020,10335,9338,64325,"University of Central Arkansas","Conway","Faulkner County",5.7,12,57367,16886
+2020,3163,7392,60419,"Henderson State University","Arkadelphia","Clark County",5.5,20.1,46464,4388
+2020,4432,9080,61927,"Southern Arkansas University","Magnolia","Columbia County",6.8,18.3,44925,3576
+2020,5887,5754,63550,"University of Arkansas-Fort Smith","Fort Smith","Sebastian County",5.7,16.8,48627,11827
+2021,8295,9512,70424,"University of Arkansas at Little Rock","Little Rock","Pulaski County",4.8,17.6,53597,35049
+2021,29068,9574,90406,"University of Arkansas","Fayetteville","Washington County",3.1,12.4,64218,39965
+2021,2670,8064,53958,"University of Arkansas at Pine Bluff","Pine Bluff","Jefferson County",6.6,20.3,46100,6526
+2021,12863,7130,66895,"Arkansas State University","Jonesboro","Craighead County",3.4,18.2,52490,13304
+2021,9640,7900,61565,"Arkansas Tech University","Russellville","Pope County",4.2,18,47049,8148
+2021,2677,8029,49939,"University of Arkansas at Monticello","Monticello","Drew County",4.8,16.5,46572,1958
+2021,10105,9563,65269,"University of Central Arkansas","Conway","Faulkner County",3.5,13.6,57573,17848
+2021,2919,7560,59722,"Henderson State University","Arkadelphia","Clark County",4.3,20,47158,4390
+2021,4434,9310,63263,"Southern Arkansas University","Magnolia","Columbia County",5.2,23.2,44651,3503
+2021,5447,5754,63094,"University of Arkansas-Fort Smith","Fort Smith","Sebastian County",3.5,19.5,49170,11937
+2022,8197,9512,70641,"University of Arkansas at Little Rock","Little Rock","Pulaski County",3.3,17.3,57057,35503
+2022,30936,9656,92078,"University of Arkansas","Fayetteville","Washington County",2.4,14.3,62100,40762
+2022,2387,8574,54036,"University of Arkansas at Pine Bluff","Pine Bluff","Jefferson County",5.1,22.2,45894,6521
+2022,13190,7456,67737,"Arkansas State University","Jonesboro","Craighead County",2.8,17.1,60580,12973
+2022,9445,8071,62535,"Arkansas Tech University","Russellville","Pope County",3.8,15.3,57881,8039
+2022,2719,8431,51497,"University of Arkansas at Monticello","Monticello","Drew County",4,20.8,48635,2006
+2022,9913,9778,65644,"University of Central Arkansas","Conway","Faulkner County",2.8,14.6,63429,18476
+2022,2519,7560,62495,"Henderson State University","Arkadelphia","Clark County",3.9,20.3,50519,4288
+2022,5094,9580,65482,"Southern Arkansas University","Magnolia","Columbia County",4,22.2,47278,3631
+2022,5379,6418,65337,"University of Arkansas-Fort Smith","Fort Smith","Sebastian County",2.8,17.1,52679,12082
+2023,8158,9617,71468,"University of Arkansas at Little Rock","Little Rock","Pulaski County",3.1,15.7,61344,35520
+2023,32140,9748,94297,"University of Arkansas","Fayetteville","Washington County",2.5,13.5,66158,40463
+2023,2100,9019,54828,"University of Arkansas at Pine Bluff","Pine Bluff","Jefferson County",4.5,24.3,49581,6292
+2023,14032,7754,68483,"Arkansas State University","Jonesboro","Craighead County",2.8,16.1,60204,13229
+2023,9487,8508,61896,"Arkansas Tech University","Russellville","Pope County",3.8,13.5,59016,7916
+2023,2761,8868,53126,"University of Arkansas at Monticello","Monticello","Drew County",3.7,20.6,48746,2145
+2023,9790,10118,66432,"University of Central Arkansas","Conway","Faulkner County",2.8,12.9,68543,19090
+2023,2136,7572,60322,"Henderson State University","Arkadelphia","Clark County",4,18.9,53561,4213
+2023,5127,9820,66193,"Southern Arkansas University","Magnolia","Columbia County",3.9,23.3,44175,3792
+2023,5506,6906,64845,"University of Arkansas-Fort Smith","Fort Smith","Sebastian County",3.2,12.8,58112,11885
+2024,8216,9748,75216,"University of Arkansas at Little Rock","Little Rock","Pulaski County",3.5,16,66706,35869
+2024,33610,10104,95881,"University of Arkansas","Fayetteville","Washington County",2.7,13.5,74040,40709
+2024,2005,9412,55759,"University of Arkansas at Pine Bluff","Pine Bluff","Jefferson County",4.9,22.3,51205,6276
+2024,15726,8090,68362,"Arkansas State University","Jonesboro","Craighead County",3.1,18.4,58784,13250
+2024,8746,8674,63497,"Arkansas Tech University","Russellville","Pope County",4,16.9,61509,7555
+2024,2856,9292,54797,"University of Arkansas at Monticello","Monticello","Drew County",4.1,17.8,55221,2162
+2024,10112,10523,67298,"University of Central Arkansas","Conway","Faulkner County",3,12.5,72916,19747
+2024,2055,8244,57874,"Henderson State University","Arkadelphia","Clark County",4.2,20.4,52380,4292
+2024,4732,9960,67147,"Southern Arkansas University","Magnolia","Columbia County",4,20.4,54388,3781
+2024,5496,7334,65787,"University of Arkansas-Fort Smith","Fort Smith","Sebastian County",3.4,12.9,62153,12323
